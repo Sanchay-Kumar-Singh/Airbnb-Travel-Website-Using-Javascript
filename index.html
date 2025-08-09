@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ExploreWorld - Travel Agency</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <nav>
+      <div class="logo"><a href="#">TravelWorld</a></div>
+      <div class="menu-icon" onclick="toggleMenu()">☰</div>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" onclick="closeMenu()">Home</a></li>
+        <li><a href="#about" onclick="closeMenu()">About</a></li>
+        <li><a href="#packages" onclick="closeMenu()">Packages</a></li>
+        <li><a href="#testimonials" onclick="closeMenu()">Testimonials</a></li>
+        <li><a href="#contact" onclick="closeMenu()">Contact Us</a></li>
+        <button><a href="#packages">Book Trip</a></button>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="home">
+    <div class="hero">
+      <h1>Discover Your Next Adventure</h1>
+      <p>Explore beautiful destinations around the world</p>
+      <button onclick="scrollToSection('packages')">View Packages</button>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <div class="outer">
+      <div class="left">
+        <h1>It's Time For a New <span>TravelWorld</span> Don't Wait Any Longer Book Your Trip Now.</h1>
+        <h2>At TravelWorld, we believe every trip is more than just a destination—it’s a story waiting to unfold. Whether you crave the peace of untouched landscapes, the allure of ancient cities, or the thrill of exploring new cultures, we’re here to make your travel dreams come alive. So why delay? Pack your bags, embrace the unknown, and let TravelWorld be your guide to unforgettable journeys and lifelong memories!</h2>
+        <button><a href="#">Book Your Plan Trip</a></button>
+      </div>
+      <div class="right">
+        <img src="Screenshot 2025-08-03 062131.png" alt="">
+      </div>
+    </div>
+  </section>
+
+  <section id="packages">
+    <h2> Destinations Package</h2>
+    <div class="cards">
+      <div class="card"><img src="baatcheet-films-E9Pca0ZNS-w-unsplash.jpg" alt="">
+        <h3>Haridwar</h3>
+        <p><span>Rs 5,999/- per Person</span></p>
+        <p>
+        <ul>
+          <li>Intercity Car Transfers
+          </li>
+          <li>Airport Pickup & Drop</li>
+          <li>Selected Meals</li>
+          <li>3 Star Hotels
+          </li>
+          <li>2 Activities
+          </li>
+        </ul>
+        </p>
+        <button><a href="#">Book Now</a></button>
+      </div>
+      <div class="card"><img src="istockphoto-1358579644-2048x2048.jpg" alt="">
+        <h3>Rishikesh</h3>
+        <p><span>Rs 6,999/- per Person</span></p>
+        <p>
+        <ul>
+          <li>Intercity Car Transfers
+          </li>
+          <li>Airport Pickup & Drop</li>
+          <li>Selected Meals</li>
+          <li>5 Star Hotels
+          </li>
+          <li>3 Activities
+          </li>
+        </ul>
+        </p>
+        <button><a href="#">Book Now</a></button>
+      </div>
+      <div class="card">
+        <img src="istockphoto-1214520904-2048x2048.jpg" alt="">
+        <h3> Mussoorie </h3>
+        <p><span>Rs 6,499/- per Person</span></p>
+        <p>
+        <ul>
+          <li>Intercity Car Transfers
+          </li>
+          <li>Airport Pickup & Drop</li>
+          <li>Selected Meals</li>
+          <li>5 Star Hotels
+          </li>
+          <li>4 Activities
+          </li>
+        </ul>
+        </p>
+        <button><a href="#">Book Now</a></button>
+      </div>
+      <div class="card">
+        <img src="istockphoto-1255138914-2048x2048.jpg" alt="">
+        <h3> Auli </h3>
+        <p><span>Rs 6,999/- per Person</span></p>
+        <p>
+        <ul>
+          <li>Intercity Car Transfers
+          </li>
+          <li>Airport Pickup & Drop</li>
+          <li>Selected Meals</li>
+          <li>5 Star Hotels
+          </li>
+          <li>3 Activities
+          </li>
+        </ul>
+        </p>
+        <button><a href="#">Book Now</a></button>
+      </div>
+      <div class="card">
+        <img src="istockphoto-458245049-2048x2048.jpg" alt="">
+        <h3> Kedarnath </h3>
+        <p><span>Rs 7,999/- per Person</span></p>
+        <p>
+        <ul>
+          <li>Intercity Car Transfers
+          </li>
+          <li>Airport Pickup & Drop</li>
+          <li>Selected Meals</li>
+          <li>3 Star Hotels
+          </li>
+          <li>4 Activities
+          </li>
+        </ul>
+        </p>
+        <button><a href="#">Book Now</a></button>
+      </div>
+      <div class="card">
+        <img src="supratik-deshmukh--fczZdF0e5o-unsplash.jpg" alt="">
+        <h3> Nanital </h3>
+        <p><span>Rs 7,499/- per Person</span></p>
+        <p>
+        <ul>
+          <li>Intercity Car Transfers
+          </li>
+          <li>Airport Pickup & Drop</li>
+          <li>Selected Meals</li>
+          <li>3 Star Hotels
+          </li>
+          <li>2 Activities
+          </li>
+        </ul>
+        </p>
+        <button><a href="#">Book Now</a></button>
+      </div>
+    </div>
+  </section>
+  <section class="img">
+    <img src="aerial-view-vang-vieng-with-mountains-balloon-sunset.jpg" alt="">
+  </section>
+  <section id="testimonials">
+    <h2>Testimonials</h2>
+    <div class="testimonialss">
+      <div class="testimonial"><img src="Screenshot 2025-08-06 031136.png" alt="">
+        <p>"TravelWorld made our honeymoon in Santorini absolutely magical. Every detail was perfectly planned, and the
+          memories will last a lifetime!"</p><span>- Avishek Rajput</span>
+      </div>
+      <div class="testimonial"><img
+          src="Screenshot 2025-08-06 032404.png" alt="">
+        <p>"Solo traveling can be scary, but TravelWorld made me feel safe and supported throughout my entire Nainital
+          adventure."</p><span>- Priya verma</span>
+      </div>
+      <div class="testimonial"><img src="Screenshot 2025-08-06 032705.png" alt="" height="160px">
+        <p>"Professional service, great prices, and unforgettable experiences. I've booked three trips with TravelWorld
+          and they never disappoint!"</p><span>- Raj Mehra</span>
+      </div>
+    </div>
+  </section>
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form id="contactForm" action="https://api.web3forms.com/submit" method="post">
+      <input type="hidden" name="access_key" value="17067777-eb0c-4d4b-8039-e3b51331296e">
+      <input type="text" placeholder="Your Name" required name="name">
+      <input type="email" placeholder="Email Address" required name="email">
+      <textarea placeholder="Your Message" required name="message"></textarea>
+      <button type="submit" value="send">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 All rights reserved - Sanchay Kumar Singhi <img
+        src="Screenshot_2025-02-25-12-35-03-20_680d03679600f7af0b4c700c6b270fe7.jpg" alt="" height="15px" width="15px">
+      (TravelWorld).</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
